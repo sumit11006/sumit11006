@@ -26,7 +26,7 @@
 ### `⚡` About Me
 
 > 3rd-year **B.Tech CSE** undergrad at **IIIT Bhopal** (`2024–2028`) & **Competitive Programming Executive** at **Codame**.  
-> Previously **SDE Intern @ Xelron AI** (Flutter, Node.js, AI workflows) and **AI Contributor @ Snorkel AI**.  
+> Previously **SDE Intern @ Xelron AI** (Flutter, Node.js, AI workflows).  
 > Focused on **real-time Computer Vision**, **cross-platform Flutter apps**, and **full-stack web architecture**. Currently open to **SWE, Frontend & ML internships**.
 
 ---
