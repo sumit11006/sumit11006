@@ -3,9 +3,9 @@
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:7aa2f7,80:bb9af7,100:f7768e&height=230&section=header&text=SUMIT%20TIWARI&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20COMPUTER%20VISION%20%E2%80%A2%20COMPETITIVE%20PROGRAMMER&descAlignY=63&descSize=15&stroke=7aa2f7&strokeWidth=1" width="100%" />
 </div>
 
-<!-- Terminal Typing Prompt -->
+<!-- Fixed Terminal Typing Prompt (Fits cleanly with zero side clipping) -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=800&color=BB9AF7&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=65&lines=%3E_root%40sumit11006%3A~%24+B.Tech+CSE+%40+IIIT+Bhopal+%7C+Ex-SDE+Intern+%40+Xelron+AI;%3E_Building+AI+Vision+Systems%2C+Flutter+Apps+%26+800%2B+DSA+Solutions" alt="Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=BB9AF7&center=true&vCenter=true&width=680&height=45&lines=root%40sumit11006%3A~%24+B.Tech+CSE+%40+IIIT+Bhopal+%7C+Ex-SDE+Intern+%40+Xelron+AI;root%40sumit11006%3A~%24+Building+AI+Vision%2C+Flutter+Apps+%26+800%2B+DSA+Solutions" alt="Terminal Typing" />
 </div>
 
 <!-- Glowing Social & CP Pills -->
@@ -50,7 +50,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<!-- Visual Project Cards (2x2 Grid instead of boring table) -->
+<!-- Visual Project Cards (Updated with your top AI & Full-Stack Repos) -->
 <div align="center">
   <h3><code>// FEATURED_BUILDS</code></h3>
   <table>
@@ -76,10 +76,10 @@
         <sub><b>Flutter • React • Node.js • MongoDB • Socket.IO</b><br/>RBAC campus platform with real-time chat & event RSVPs</sub>
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/sumit11006/medi_reminder">
-          <img src="https://github-stats-extended.vercel.app/api/pin/?username=sumit11006&repo=medi_reminder&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7" width="100%" />
+        <a href="https://github.com/sumit11006/KisanDrishti-VisionNet">
+          <img src="https://github-stats-extended.vercel.app/api/pin/?username=sumit11006&repo=KisanDrishti-VisionNet&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7" width="100%" />
         </a>
-        <sub><b>Flutter • Dart • Local Notifications</b><br/>Scheduled medication alert & dosage tracking mobile app</sub>
+        <sub><b>Python • Computer Vision • Deep Learning</b><br/>AI-powered agricultural vision & crop intelligence pipeline</sub>
       </td>
     </tr>
   </table>
@@ -87,16 +87,9 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<!-- GitHub Trophies -->
+<!-- Side-by-Side Analytics Cards (All verified working in your screenshot) -->
 <div align="center">
-  <h3><code>// TROPHIES_&_TELEMETRY</code></h3>
-  <img src="https://github-profile-trophy.vercel.app/?username=sumit11006&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="95%" />
-</div>
-
-<br/>
-
-<!-- Side-by-Side Analytics Cards -->
-<div align="center">
+  <h3><code>// TELEMETRY_&_STATS</code></h3>
   <img height="175" src="https://github-stats-extended.vercel.app/api?username=sumit11006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7" />
   <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumit11006&layout=compact&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7" />
 </div>
@@ -105,12 +98,7 @@
   <img src="https://streak-stats.demolab.com?user=sumit11006&theme=tokyonight&hide_border=true&background=16161e&ring=bb9af7&fire=f7768e&currStreakLabel=7aa2f7" />
 </div>
 
-<!-- Live Contribution Activity Wave Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sumit11006&bg_color=16161e&color=7aa2f7&line=bb9af7&point=f7768e&area=true&hide_border=true" width="95%" />
-</div>
-
-<!-- Automated Contribution Snake (Requires Step 2 Workflow) -->
+<!-- Automated Contribution Snake (Appears once snake.yml workflow finishes) -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumit11006/sumit11006/output/github-contribution-grid-snake-dark.svg" />
