@@ -1,104 +1,83 @@
-<!-- Animated Neon Header -->
+<!-- Full-Width Sleek Gradient Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:7aa2f7,80:bb9af7,100:f7768e&height=230&section=header&text=SUMIT%20TIWARI&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20COMPUTER%20VISION%20%E2%80%A2%20COMPETITIVE%20PROGRAMMER&descAlignY=63&descSize=15&stroke=7aa2f7&strokeWidth=1" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:3b82f6,85:8b5cf6,100:ec4899&height=220&section=header&text=Sumit%20Tiwari&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%20%E2%80%A2%20%20Computer%20Vision%20%20%E2%80%A2%20%20Competitive%20Programmer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 </div>
 
-<!-- Fixed Terminal Typing Prompt (Fits cleanly with zero side clipping) -->
+<!-- Clean Single-Line Typing Subtitle -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=BB9AF7&center=true&vCenter=true&width=680&height=45&lines=root%40sumit11006%3A~%24+B.Tech+CSE+%40+IIIT+Bhopal+%7C+Ex-SDE+Intern+%40+Xelron+AI;root%40sumit11006%3A~%24+Building+AI+Vision%2C+Flutter+Apps+%26+800%2B+DSA+Solutions" alt="Terminal Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=B.Tech+CSE+%40+IIIT+Bhopal+%E2%80%A2+Ex-SDE+Intern+%40+Xelron+AI;Building+AI+Vision+Pipelines%2C+Flutter+Apps+%26+Scalable+Web+Systems;800%2B+DSA+Problems+Solved+%E2%80%A2+Codeforces+Pupil+%E2%80%A2+CodeChef+3%E2%98%85" alt="Typing SVG" />
 </div>
 
-<!-- Glowing Social & CP Pills -->
-<p align="center">
-  <a href="https://vision-var.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-VisionVAR-f7768e?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://codeforces.com/profile/sumit11006"><img src="https://img.shields.io/badge/CODEFORCES-Pupil_(1273)-7aa2f7?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
-  <a href="https://www.codechef.com/users/sumit_50_0"><img src="https://img.shields.io/badge/CODECHEF-3★_(1655)-e0af68?style=for-the-badge&logo=codechef&logoColor=black" /></a>
-  <a href="https://leetcode.com/u/sumit11006/"><img src="https://img.shields.io/badge/LEETCODE-sumit11006-9ece6a?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="mailto:sumittiwari11006@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Connect-bb9af7?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<br/>
 
-<!-- Neon Gradient Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- Side-by-Side Bio + Animated Dev GIF -->
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      <h3><code>// WHO_AM_I.sh</code></h3>
-      <ul>
-        <li>🎓 <b>Education:</b> B.Tech in Computer Science & Engineering @ <b>IIIT Bhopal</b> (2025–2029)</li>
-        <li>💼 <b>Experience:</b> SDE Intern @ <b>Xelron AI</b> • AI Contributor @ <b>Snorkel AI</b></li>
-        <li>🏆 <b>Leadership:</b> Competitive Programming Executive @ <b>Codame</b></li>
-        <li>⚡ <b>Focus:</b> Real-time Computer Vision (YOLOv8/PyTorch), Cross-Platform Flutter & Full-Stack Web</li>
-        <li>🎯 <b>Status:</b> Open to <b>SWE, Frontend & ML Internships</b></li>
-      </ul>
-    </td>
-    <td width="40%" align="center">
-      <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- Interactive Tech Matrix -->
+<!-- Cohesive Action Pills -->
 <div align="center">
-  <h3><code>// TECH_ARSENAL</code></h3>
-  <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,dart,flutter,react,nextjs,tailwind,nodejs&perline=10" /><br/>
+  <a href="https://vision-var.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-VisionVAR-ec4899?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://codeforces.com/profile/sumit11006"><img src="https://img.shields.io/badge/Codeforces-1273_Pupil-3b82f6?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://www.codechef.com/users/sumit_50_0"><img src="https://img.shields.io/badge/CodeChef-1655_3★-f59e0b?style=for-the-badge&logo=codechef&logoColor=black" /></a>
+  <a href="https://leetcode.com/u/sumit11006/"><img src="https://img.shields.io/badge/LeetCode-sumit11006-10b981?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="mailto:sumittiwari11006@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</div>
+
+<br/>
+
+---
+
+### `⚡` About Me
+
+> 2nd-year **B.Tech CSE** undergrad at **IIIT Bhopal** (`2025–2029`) & **Competitive Programming Executive** at **Codame**.  
+> Previously **SDE Intern @ Xelron AI** (Flutter, Node.js, AI workflows) and **AI Contributor @ Snorkel AI**.  
+> Focused on **real-time Computer Vision**, **cross-platform Flutter apps**, and **full-stack web architecture**. Currently open to **SWE, Frontend & ML internships**.
+
+---
+
+### `🛠️` Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,dart,flutter,react,nextjs,tailwind,nodejs&perline=10" /><br/><br/>
   <img src="https://skillicons.dev/icons?i=express,fastapi,pytorch,postgres,mongodb,firebase,supabase,git,github,linux&perline=10" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<br/>
 
-<!-- Visual Project Cards (Updated with your top AI & Full-Stack Repos) -->
+---
+
+### `🚀` Featured Projects
+
+#### 1. [VisionVAR](https://github.com/sumit11006/VisionVAR) &nbsp; [![Live](https://img.shields.io/badge/LIVE-ec4899?style=flat-square&logo=vercel&logoColor=white)](https://vision-var.vercel.app/)
+> Real-time AI football match analysis platform that tracks players and the ball via **YOLOv8 + PyTorch**, streams live telemetry over WebSockets, and generates tactical insights with the **Gemini API**.  
+> `Next.js` `FastAPI` `PyTorch` `YOLOv8` `Supabase` `WebSockets`
+
+#### 2. [MediSync](https://github.com/sumit11006/MediSync)
+> Dual-app healthcare and medicine ordering platform featuring an admin inventory dashboard, **WhatsApp OTP authentication**, cloud media pipelines, and **UPI deep-link payments**.  
+> `Flutter` `Node.js` `Firebase Firestore` `Cloudinary` `UPI`
+
+#### 3. [CampusConnect](https://github.com/sumit11006/Campus_Connect)
+> Full-stack campus community platform with **Role-Based Access Control (RBAC)**, JWT authentication, real-time messaging via **Socket.IO**, and an interactive event/RSVP feed.  
+> `Flutter` `React` `Node.js` `Express` `MongoDB` `Socket.IO`
+
+#### 4. [KisanDrishti-VisionNet](https://github.com/sumit11006/KisanDrishti-VisionNet)
+> Deep learning computer vision pipeline designed for automated agricultural crop analysis and visual intelligence.  
+> `Python` `PyTorch` `Computer Vision`
+
+<br/>
+
+---
+
+### `📊` GitHub Telemetry
+
 <div align="center">
-  <h3><code>// FEATURED_BUILDS</code></h3>
-  <table>
-    <tr>
-      <td width="50%" align="center">
-        <a href="https://github.com/sumit11006/VisionVAR">
-          <img src="https://github-stats-extended.vercel.app/api/pin/?username=sumit11006&repo=VisionVAR&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7" width="100%" />
-        </a>
-        <sub><b>Next.js • FastAPI • YOLOv8 • PyTorch • Supabase</b><br/>Real-time AI football match tracking & tactical insights (<a href="https://vision-var.vercel.app/">Live</a>)</sub>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://github.com/sumit11006/MediSync">
-          <img src="https://github-stats-extended.vercel.app/api/pin/?username=sumit11006&repo=MediSync&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7" width="100%" />
-        </a>
-        <sub><b>Flutter • Node.js • Firestore • Cloudinary</b><br/>Dual-app medicine ordering platform with WhatsApp OTP & UPI</sub>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center">
-        <a href="https://github.com/sumit11006/Campus_Connect">
-          <img src="https://github-stats-extended.vercel.app/api/pin/?username=sumit11006&repo=Campus_Connect&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7" width="100%" />
-        </a>
-        <sub><b>Flutter • React • Node.js • MongoDB • Socket.IO</b><br/>RBAC campus platform with real-time chat & event RSVPs</sub>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://github.com/sumit11006/KisanDrishti-VisionNet">
-          <img src="https://github-stats-extended.vercel.app/api/pin/?username=sumit11006&repo=KisanDrishti-VisionNet&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7" width="100%" />
-        </a>
-        <sub><b>Python • Computer Vision • Deep Learning</b><br/>AI-powered agricultural vision & crop intelligence pipeline</sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- Side-by-Side Analytics Cards (All verified working in your screenshot) -->
-<div align="center">
-  <h3><code>// TELEMETRY_&_STATS</code></h3>
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=sumit11006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7&icon_color=bb9af7" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumit11006&layout=compact&theme=tokyonight&hide_border=true&bg_color=16161e&title_color=7aa2f7" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=sumit11006&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6&text_color=e2e8f0" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sumit11006&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=sumit11006&theme=tokyonight&hide_border=true&background=16161e&ring=bb9af7&fire=f7768e&currStreakLabel=7aa2f7" />
+  <img src="https://streak-stats.demolab.com?user=sumit11006&hide_border=true&background=0d1117&ring=8b5cf6&fire=ec4899&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" />
 </div>
 
-<!-- Automated Contribution Snake (Appears once snake.yml workflow finishes) -->
+<br/>
+
+<!-- Automated Contribution Snake -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumit11006/sumit11006/output/github-contribution-grid-snake-dark.svg" />
@@ -107,6 +86,7 @@
   </picture>
 </div>
 
+<!-- Matching Gradient Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:7aa2f7,80:bb9af7,100:f7768e&height=110&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:3b82f6,85:8b5cf6,100:ec4899&height=100&section=footer" width="100%" />
 </div>
