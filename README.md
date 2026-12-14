@@ -77,6 +77,13 @@
 
 <br/>
 
+<!-- Standard Contribution Calendar -->
+<div align="center">
+  <img src="https://ghchart.rshah.org/sumit11006" alt="Sumit Tiwari's GitHub Contribution Chart" width="95%" />
+</div>
+
+<br/>
+
 <!-- Automated Contribution Snake -->
 <div align="center">
   <picture>
