@@ -33,6 +33,15 @@
 
 ### `🛠️` Tech Stack
 
+<!-- Core Stack Banners -->
+<div align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+</div>
+
+<br/>
+
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,dart,flutter,react,nextjs,tailwind,nodejs&perline=10" /><br/><br/>
   <img src="https://skillicons.dev/icons?i=express,fastapi,pytorch,postgres,mongodb,firebase,supabase,git,github,linux&perline=10" />
@@ -73,13 +82,6 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=sumit11006&hide_border=true&background=0d1117&ring=8b5cf6&fire=ec4899&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" />
-</div>
-
-<br/>
-
-<!-- Standard Contribution Calendar -->
-<div align="center">
-  <img src="https://ghchart.rshah.org/sumit11006" alt="Sumit Tiwari's GitHub Contribution Chart" width="95%" />
 </div>
 
 <br/>
