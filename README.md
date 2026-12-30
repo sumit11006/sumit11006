@@ -13,7 +13,7 @@
 <!-- Cohesive Action Pills -->
 <div align="center">
   <a href="https://vision-var.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-VisionVAR-ec4899?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://codeforces.com/profile/sumit11006"><img src="https://img.shields.io/badge/Codeforces-1273_Pupil-3b82f6?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://codeforces.com/profile/sumit11006"><img src="https://img.shields.io/badge/Codeforces-1497_Specialist-3b82f6?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
   <a href="https://www.codechef.com/users/sumit_50_0"><img src="https://img.shields.io/badge/CodeChef-1655_3★-f59e0b?style=for-the-badge&logo=codechef&logoColor=black" /></a>
   <a href="https://leetcode.com/u/sumit11006/"><img src="https://img.shields.io/badge/LeetCode-sumit11006-10b981?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="mailto:sumittiwari11006@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
